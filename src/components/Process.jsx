@@ -49,7 +49,7 @@ const Process = () => {
                 hidden: { opacity: 0 },
                 visible: {
                   opacity: 1,
-                  transition: { staggerChildren: 0.08 }
+                  transition: { staggerChildren: 0.05 }
                 }
               }}
               className="font-display text-4xl sm:text-5xl lg:text-6xl text-balance text-foreground relative z-10"
@@ -61,7 +61,7 @@ const Process = () => {
                     hidden: { opacity: 0, y: 15, filter: "blur(15px)" },
                     visible: { opacity: 1, y: 0, filter: "blur(0px)" }
                   }}
-                  transition={{ duration: 1.2, ease: "easeOut" }}
+                  transition={{ duration: 0.8, ease: "easeOut" }}
                   className="inline-block mr-[0.2em]"
                 >
                   {word}
@@ -72,7 +72,7 @@ const Process = () => {
                   hidden: { opacity: 0, scale: 0.9, filter: "blur(15px)" },
                   visible: { opacity: 1, scale: 1, filter: "blur(0px)" }
                 }}
-                transition={{ duration: 1.4, ease: "easeOut" }}
+                transition={{ duration: 1.0, ease: "easeOut" }}
                 className="text-gold-gradient not-italic font-medium inline-block"
               >
                 destiny
@@ -84,7 +84,7 @@ const Process = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 1, delay: 1.5 }}
+              transition={{ duration: 0.7, delay: 1.0 }}
               className="absolute inset-0 font-display text-4xl sm:text-5xl lg:text-6xl text-balance animate-text-scan pointer-events-none z-20"
               aria-hidden="true"
             >
@@ -98,7 +98,7 @@ const Process = () => {
             initial={{ opacity: 0, y: 15, filter: "blur(8px)" }}
             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             viewport={{ once: true }}
-            transition={{ duration: 1, delay: 1.2 }}
+            transition={{ duration: 0.7, delay: 0.8 }}
             className="mt-5 text-muted-foreground relative z-10"
           >
             From photo to full life blueprint — in under a minute.
@@ -113,14 +113,14 @@ const Process = () => {
           <div className="hidden md:flex absolute top-12 left-0 right-0 h-24 items-center justify-around pointer-events-none px-[12%] z-20">
             <div
               data-aos="fade-right"
-              data-aos-delay="200"
+              data-aos-delay="150"
               className="flex items-center"
             >
               <MoveRight className="w-8 h-8 text-primary/60" />
             </div>
             <div
               data-aos="fade-right"
-              data-aos-delay="600"
+              data-aos-delay="450"
               className="flex items-center"
             >
               <MoveRight className="w-8 h-8 text-primary/60" />
@@ -130,8 +130,8 @@ const Process = () => {
           {steps.map((s, i) => {
             const isActive = active === i;
             const isDim = active !== null && active !== i;
-            // Sequential delay: 0, 400, 800 (Step 1 -> Arrow 1 (200) -> Step 2 (400) -> Arrow 2 (600) -> Step 3 (800))
-            const delay = i * 400; 
+            // Sequential delay: 0, 300, 600
+            const delay = i * 300; 
             
             return (
               <div

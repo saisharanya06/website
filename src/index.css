@@ -243,19 +243,19 @@
 }
 
 .animate-breathe {
-  animation: breathe 7s ease-in-out infinite;
+  animation: breathe 5s ease-in-out infinite;
 }
 
 .animate-soft-glow {
-  animation: soft-glow 4.5s ease-in-out infinite;
+  animation: soft-glow 3.5s ease-in-out infinite;
 }
 
 .animate-accuracy-pulse {
-  animation: accuracy-pulse 3s ease-in-out infinite;
+  animation: accuracy-pulse 2.5s ease-in-out infinite;
 }
 
 .animate-glow-pulse {
-  animation: glow-pulse 2.5s ease-in-out infinite;
+  animation: glow-pulse 2.0s ease-in-out infinite;
 }
 
 @keyframes slow-float {
@@ -271,11 +271,11 @@
 .animate-shimmer {
   background: linear-gradient(90deg, transparent, hsl(243 75% 59% / 0.1), transparent);
   background-size: 200% 100%;
-  animation: shimmer 2.5s infinite;
+  animation: shimmer 2s infinite;
 }
 
 .animate-marquee {
-  animation: marquee 40s linear infinite;
+  animation: marquee 30s linear infinite;
 }
 
 @keyframes ripple {
@@ -291,7 +291,7 @@
 }
 
 .animate-ripple {
-  animation: ripple 1.6s ease-out infinite;
+  animation: ripple 1.2s ease-out infinite;
   transform-origin: center;
 }
 
@@ -313,7 +313,7 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
-  animation: text-scan-vertical 5s linear infinite;
+  animation: text-scan-vertical 4s linear infinite;
   pointer-events: none;
 }
 

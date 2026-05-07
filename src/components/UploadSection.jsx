@@ -16,7 +16,7 @@ const PalmUpload = ({ side, label, hint, onPreviewChange }) => {
     setProgress(0);
     const url = URL.createObjectURL(file);
     const start = performance.now();
-    const duration = 1800;
+    const duration = 1000;
     const tick = (t) => {
       const p = Math.min(1, (t - start) / duration);
       setProgress(Math.round(p * 100));
@@ -69,7 +69,7 @@ const PalmUpload = ({ side, label, hint, onPreviewChange }) => {
               <div className="absolute inset-0 animate-shimmer opacity-70" />
               <div
                 className="absolute left-0 right-0 h-16 bg-gradient-to-b from-transparent via-primary/60 to-transparent blur-md"
-                style={{ animation: "scan-sweep 1.6s ease-in-out infinite" }}
+                style={{ animation: "scan-sweep 1.0s ease-in-out infinite" }}
               />
 
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-2">
@@ -160,7 +160,7 @@ const UploadSection = () => {
     setTimeout(() => {
       setIsAnalyzing(false);
       setIsComplete(true);
-    }, 2500);
+    }, 1500);
   };
 
   return (
@@ -187,7 +187,7 @@ const UploadSection = () => {
                 hidden: { opacity: 0 },
                 visible: {
                   opacity: 1,
-                  transition: { staggerChildren: 0.08 }
+                  transition: { staggerChildren: 0.05 }
                 }
               }}
               className="font-display text-4xl sm:text-5xl lg:text-6xl text-balance text-foreground relative z-10"
@@ -199,7 +199,7 @@ const UploadSection = () => {
                     hidden: { opacity: 0, y: 15, filter: "blur(10px)" },
                     visible: { opacity: 1, y: 0, filter: "blur(0px)" }
                   }}
-                  transition={{ duration: 1.2, ease: "easeOut" }}
+                  transition={{ duration: 0.8, ease: "easeOut" }}
                   className="inline-block mr-[0.2em]"
                 >
                   {word}
@@ -221,7 +221,7 @@ const UploadSection = () => {
                     hidden: { opacity: 0, y: 15, filter: "blur(10px)" },
                     visible: { opacity: 1, y: 0, filter: "blur(0px)" }
                   }}
-                  transition={{ duration: 1.2, ease: "easeOut" }}
+                  transition={{ duration: 0.8, ease: "easeOut" }}
                   className="inline-block ml-[0.2em]"
                 >
                   {word}
@@ -234,7 +234,7 @@ const UploadSection = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 1, delay: 1 }}
+              transition={{ duration: 0.7, delay: 0.8 }}
               className="absolute inset-0 font-display text-4xl sm:text-5xl lg:text-6xl text-balance animate-text-scan pointer-events-none z-20"
               aria-hidden="true"
             >
@@ -253,7 +253,7 @@ const UploadSection = () => {
               initial={{ opacity: 0, y: 15, filter: "blur(8px)" }}
               whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.8 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
               className="text-muted-foreground text-balance relative z-10"
             >
               Upload both palms. Our AI, trained on centuries of palmistry
@@ -264,7 +264,7 @@ const UploadSection = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 1, delay: 1.5 }}
+              transition={{ duration: 0.7, delay: 1.0 }}
               className="absolute inset-0 text-balance animate-text-scan pointer-events-none z-20"
               aria-hidden="true"
             >
@@ -282,7 +282,7 @@ const UploadSection = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -40 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.5 }}
             className="glass-strong rounded-3xl p-6 sm:p-10"
           >
             {/* Top row: step pill + counter */}
@@ -396,7 +396,7 @@ const UploadSection = () => {
             key="results-view"
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.5 }}
             className="glass-strong rounded-3xl p-8 sm:p-14 max-w-4xl mx-auto"
           >
             <div className="text-center mb-10 text-scan-reveal">
@@ -438,7 +438,7 @@ const UploadSection = () => {
                   key={trait}
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.4, delay: i * 0.1 + 0.5 }}
+                  transition={{ duration: 0.3, delay: i * 0.05 + 0.3 }}
                   className="px-5 py-2.5 rounded-full border border-primary/30 bg-background/50 text-xs sm:text-sm text-foreground/90 text-center"
                 >
                   {trait}

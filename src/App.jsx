@@ -15,7 +15,7 @@ const queryClient = new QueryClient();
 const App = () => {
   useEffect(() => {
     AOS.init({
-      duration: 1000,
+      duration: 700,
       once: true,
       easing: "ease-out-cubic",
     });
@@ -23,7 +23,7 @@ const App = () => {
     // Refresh AOS after a small delay to ensure all dynamic content is accounted for
     const timer = setTimeout(() => {
       AOS.refresh();
-    }, 1200);
+    }, 800);
     
     return () => clearTimeout(timer);
   }, []);

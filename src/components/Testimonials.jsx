@@ -67,7 +67,7 @@ const Card = ({ t, idx }) => (
           initial={{ opacity: 0, scale: 0.5 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          transition={{ delay: idx * 0.05 + i * 0.06 }}
+          transition={{ delay: idx * 0.03 + i * 0.04 }}
         >
           <Star
             className={`h-4 w-4 ${i < t.rating ? "fill-primary text-primary" : "text-muted"}`}
@@ -109,7 +109,7 @@ const Testimonials = () => (
               hidden: { opacity: 0 },
               visible: {
                 opacity: 1,
-                transition: { staggerChildren: 0.08 }
+                transition: { staggerChildren: 0.05 }
               }
             }}
             className="font-display text-4xl sm:text-5xl lg:text-6xl text-balance text-foreground relative z-10"
@@ -121,7 +121,7 @@ const Testimonials = () => (
                   hidden: { opacity: 0, y: 15, filter: "blur(15px)" },
                   visible: { opacity: 1, y: 0, filter: "blur(0px)" }
                 }}
-                transition={{ duration: 1.2, ease: "easeOut" }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
                 className="inline-block mr-[0.2em]"
               >
                 {word}
@@ -132,7 +132,7 @@ const Testimonials = () => (
                 hidden: { opacity: 0, scale: 0.9, filter: "blur(15px)" },
                 visible: { opacity: 1, scale: 1, filter: "blur(0px)" }
               }}
-              transition={{ duration: 1.4, ease: "easeOut" }}
+              transition={{ duration: 1.0, ease: "easeOut" }}
               className="text-gold-gradient not-italic font-medium inline-block"
             >
               path.
@@ -144,7 +144,7 @@ const Testimonials = () => (
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            transition={{ duration: 1, delay: 1.5 }}
+            transition={{ duration: 0.7, delay: 1.0 }}
             className="absolute inset-0 font-display text-4xl sm:text-5xl lg:text-6xl text-balance animate-text-scan pointer-events-none z-20"
             aria-hidden="true"
           >
@@ -158,7 +158,7 @@ const Testimonials = () => (
           initial={{ opacity: 0, y: 15, filter: "blur(8px)" }}
           whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           viewport={{ once: true }}
-          transition={{ duration: 1, delay: 1.2 }}
+          transition={{ duration: 0.7, delay: 0.8 }}
           className="mt-5 text-muted-foreground relative z-10"
         >
           Here's what they say after their reading.
@@ -171,7 +171,7 @@ const Testimonials = () => (
         viewport={{ once: true, margin: "-60px" }}
         variants={{
           hidden: {},
-          show: { transition: { staggerChildren: 0.15 } },
+          show: { transition: { staggerChildren: 0.1 } },
         }}
         className="grid grid-cols-2 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mb-14"
       >
@@ -184,7 +184,7 @@ const Testimonials = () => (
                 opacity: 1,
                 y: 0,
                 scale: 1,
-                transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+                transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
               },
             }}
             whileHover={{ y: -4, scale: 1.03 }}

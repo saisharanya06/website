@@ -51,7 +51,7 @@ const FAQ = () => {
                 hidden: { opacity: 0 },
                 visible: {
                   opacity: 1,
-                  transition: { staggerChildren: 0.08 }
+                  transition: { staggerChildren: 0.05 }
                 }
               }}
               className="font-display text-4xl sm:text-5xl lg:text-6xl text-balance text-foreground relative z-10"
@@ -63,7 +63,7 @@ const FAQ = () => {
                     hidden: { opacity: 0, y: 15, filter: "blur(15px)" },
                     visible: { opacity: 1, y: 0, filter: "blur(0px)" }
                   }}
-                  transition={{ duration: 1.2, ease: "easeOut" }}
+                  transition={{ duration: 0.8, ease: "easeOut" }}
                   className="inline-block mr-[0.2em]"
                 >
                   {word}
@@ -74,7 +74,7 @@ const FAQ = () => {
                   hidden: { opacity: 0, scale: 0.9, filter: "blur(15px)" },
                   visible: { opacity: 1, scale: 1, filter: "blur(0px)" }
                 }}
-                transition={{ duration: 1.4, ease: "easeOut" }}
+                transition={{ duration: 1.0, ease: "easeOut" }}
                 className="text-gold-gradient not-italic font-medium inline-block"
               >
                 know.
@@ -86,7 +86,7 @@ const FAQ = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 1, delay: 1.5 }}
+              transition={{ duration: 0.7, delay: 1.0 }}
               className="absolute inset-0 font-display text-4xl sm:text-5xl lg:text-6xl text-balance animate-text-scan pointer-events-none z-20"
               aria-hidden="true"
             >
@@ -100,7 +100,7 @@ const FAQ = () => {
             initial={{ opacity: 0, y: 15, filter: "blur(8px)" }}
             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             viewport={{ once: true }}
-            transition={{ duration: 1, delay: 1.2 }}
+            transition={{ duration: 0.7, delay: 0.8 }}
             className="mt-5 text-muted-foreground relative z-10"
           >
             Still have questions? Write to us at{" "}
@@ -137,7 +137,7 @@ const FAQ = () => {
                 <div
                   key={i}
                   data-aos="fade-up-left"
-                  data-aos-delay={i * 50}
+                  data-aos-delay={i * 30}
                   className={`rounded-2xl glass overflow-hidden transition-all ${isOpen ? "glow-gold" : ""}`}
                 >
                   <button
@@ -159,7 +159,7 @@ const FAQ = () => {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.3 }}
+                        transition={{ duration: 0.2 }}
                       >
                         <p className="px-6 pb-6 text-sm text-muted-foreground leading-relaxed">
                           {f.a}

@@ -51,7 +51,7 @@ const Hero = ({ isReady }) => {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={isReady ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.4 }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-[9px] sm:text-[10px] uppercase tracking-[0.2em] text-primary mx-auto md:mx-0"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
@@ -75,8 +75,8 @@ const Hero = ({ isReady }) => {
                       y: 0 
                     } : {}}
                     transition={{ 
-                      duration: 1.2, 
-                      delay: i * 0.03,
+                      duration: 0.8, 
+                      delay: i * 0.02,
                       ease: "easeOut" 
                     }}
                     className="inline-block whitespace-pre"
@@ -87,7 +87,7 @@ const Hero = ({ isReady }) => {
                 <motion.em
                   initial={{ opacity: 0, filter: "blur(20px)", scale: 0.9 }}
                   animate={isReady ? { opacity: 1, filter: "blur(0px)", scale: 1 } : {}}
-                  transition={{ duration: 1.5, delay: 0.8 }}
+                  transition={{ duration: 1.0, delay: 0.5 }}
                   className="text-gold-gradient not-italic font-medium inline-block mx-2"
                 >
                   only they
@@ -102,8 +102,8 @@ const Hero = ({ isReady }) => {
                       y: 0 
                     } : {}}
                     transition={{ 
-                      duration: 1.2, 
-                      delay: (i + 30) * 0.03,
+                      duration: 0.8, 
+                      delay: (i + 30) * 0.02,
                       ease: "easeOut" 
                     }}
                     className="inline-block whitespace-pre"
@@ -117,7 +117,7 @@ const Hero = ({ isReady }) => {
               <motion.h1
                 initial={{ opacity: 0 }}
                 animate={isReady ? { opacity: 1 } : {}}
-                transition={{ duration: 1, delay: 1.5 }}
+                transition={{ duration: 0.7, delay: 1.0 }}
                 className="absolute inset-0 font-display text-4xl sm:text-5xl lg:text-7xl leading-[1.1] tracking-tight text-balance animate-text-scan pointer-events-none z-20"
                 aria-hidden="true"
               >
@@ -135,7 +135,7 @@ const Hero = ({ isReady }) => {
               <motion.p
                 initial={{ opacity: 0, y: 20, filter: "blur(15px)" }}
                 animate={isReady ? { opacity: 1, y: 0, filter: "blur(0px)" } : {}}
-                transition={{ duration: 0.9, delay: 1.5 }}
+                transition={{ duration: 0.6, delay: 1.0 }}
                 className="text-base sm:text-lg text-muted-foreground max-w-lg mx-auto md:mx-0 text-balance relative z-10 px-2 sm:px-0"
               >
                 Every line on your palm holds a message. PalmRekha reads what your
@@ -148,7 +148,7 @@ const Hero = ({ isReady }) => {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={isReady ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.7, delay: 1.8 }}
+            transition={{ duration: 0.5, delay: 1.2 }}
             className="flex flex-wrap items-center justify-center md:justify-start gap-4"
           >
             <a
@@ -169,7 +169,7 @@ const Hero = ({ isReady }) => {
           <motion.div
             initial={{ opacity: 0 }}
             animate={isReady ? { opacity: 1 } : {}}
-            transition={{ duration: 0.8, delay: 2.2 }}
+            transition={{ duration: 0.6, delay: 1.5 }}
             className="flex items-center justify-center md:justify-start gap-4 pt-2"
           >
             <div className="flex -space-x-3">
@@ -198,7 +198,7 @@ const Hero = ({ isReady }) => {
           onMouseLeave={handleLeave}
           initial={{ opacity: 0, scale: 0.95 }}
           animate={isReady ? { opacity: 1, scale: 1 } : {}}
-          transition={{ duration: 1.2, delay: 0.3, ease: "easeOut" }}
+          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           className="relative aspect-[4/5] max-w-[280px] sm:max-w-[380px] mx-auto w-full mt-8 md:mt-0"
           style={{ perspective: 1000 }}
         >

@@ -53,7 +53,7 @@ const HeroPalm = ({ rx, ry, isReady }) => {
         defaults: { ease: "power2.inOut" }
       });
 
-      const duration = 12; // Slower, more cinematic cycle
+      const duration = 8; // Faster cycle
 
       // Initial Hidden State
       gsap.set([heartRef.current, headRef.current, lifeRef.current], {
@@ -79,36 +79,36 @@ const HeroPalm = ({ rx, ry, isReady }) => {
 
       // 2. Heart Line Reveal Sequence (Scanner hits at 28%)
       const heartTrigger = duration * 0.28;
-      tl.to(heartRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 2.5 }, heartTrigger);
-      tl.to(connRefs.current[0], { opacity: 0.4, strokeDashoffset: 0, duration: 1.2 }, heartTrigger + 0.3);
-      tl.to(heartLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.5 }, heartTrigger + 0.6);
+      tl.to(heartRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 1.5 }, heartTrigger);
+      tl.to(connRefs.current[0], { opacity: 0.4, strokeDashoffset: 0, duration: 0.8 }, heartTrigger + 0.2);
+      tl.to(heartLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.0 }, heartTrigger + 0.4);
 
       // 3. Head Line Reveal Sequence (Scanner hits at 52%)
       const headTrigger = duration * 0.52;
       // Fade out Heart as Head starts
       tl.to([heartRef.current, connRefs.current[0], heartLabelRef.current], {
-        opacity: 0, duration: 1, filter: "blur(8px)"
-      }, headTrigger - 0.4);
+        opacity: 0, duration: 0.8, filter: "blur(8px)"
+      }, headTrigger - 0.3);
 
-      tl.to(headRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 2.5 }, headTrigger);
-      tl.to(connRefs.current[1], { opacity: 0.4, strokeDashoffset: 0, duration: 1.2 }, headTrigger + 0.3);
-      tl.to(headLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.5 }, headTrigger + 0.6);
+      tl.to(headRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 1.5 }, headTrigger);
+      tl.to(connRefs.current[1], { opacity: 0.4, strokeDashoffset: 0, duration: 0.8 }, headTrigger + 0.2);
+      tl.to(headLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.0 }, headTrigger + 0.4);
 
       // 4. Life Line Reveal Sequence (Scanner hits at 78%)
       const lifeTrigger = duration * 0.78;
       // Fade out Head as Life starts
       tl.to([headRef.current, connRefs.current[1], headLabelRef.current], {
-        opacity: 0, duration: 1, filter: "blur(8px)"
-      }, lifeTrigger - 0.4);
+        opacity: 0, duration: 0.8, filter: "blur(8px)"
+      }, lifeTrigger - 0.3);
 
-      tl.to(lifeRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 2.5 }, lifeTrigger);
-      tl.to(connRefs.current[2], { opacity: 0.4, strokeDashoffset: 0, duration: 1.2 }, lifeTrigger + 0.3);
-      tl.to(lifeLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.5 }, lifeTrigger + 0.6);
+      tl.to(lifeRef.current, { opacity: 0.8, strokeDashoffset: 0, duration: 1.5 }, lifeTrigger);
+      tl.to(connRefs.current[2], { opacity: 0.4, strokeDashoffset: 0, duration: 0.8 }, lifeTrigger + 0.2);
+      tl.to(lifeLabelRef.current, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.0 }, lifeTrigger + 0.4);
 
       // Final Fade Out before loop
       tl.to([lifeRef.current, connRefs.current[2], lifeLabelRef.current], {
-        opacity: 0, duration: 1, filter: "blur(8px)"
-      }, duration - 0.4);
+        opacity: 0, duration: 0.8, filter: "blur(8px)"
+      }, duration - 0.3);
 
     }, containerRef);
 

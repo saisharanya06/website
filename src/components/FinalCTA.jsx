@@ -31,8 +31,8 @@ const FinalCTA = () => {
                   filter: "blur(0px)",
                   y: 0,
                   transition: { 
-                    duration: 1.2,
-                    delay: i * 0.05,
+                    duration: 0.8,
+                    delay: i * 0.03,
                     ease: "easeOut"
                   } 
                 }}
@@ -55,8 +55,8 @@ const FinalCTA = () => {
                   filter: "blur(0px)",
                   y: 0,
                   transition: { 
-                    duration: 1.2,
-                    delay: (i + 15) * 0.05,
+                    duration: 0.8,
+                    delay: (i + 15) * 0.03,
                     ease: "easeOut"
                   } 
                 }}
@@ -74,7 +74,7 @@ const FinalCTA = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 1.2 }}
+          transition={{ duration: 0.6, delay: 0.8 }}
           whileHover={{ scale: 1.05 }}
           className="inline-flex items-center gap-2 px-9 py-4 rounded-full bg-gradient-gold text-primary-foreground font-medium animate-glow-pulse shadow-2xl shadow-primary/20"
         >

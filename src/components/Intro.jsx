@@ -17,7 +17,7 @@ const Intro = ({ onComplete }) => {
           // Final fade out of intro to reveal site
           gsap.to(containerRef.current, {
             opacity: 0,
-            duration: 1.5,
+            duration: 0.8,
             ease: "power2.inOut",
             onComplete
           });
@@ -30,46 +30,46 @@ const Intro = ({ onComplete }) => {
       gsap.set(energyRef.current, { scale: 0, opacity: 0, filter: "blur(40px)" });
       gsap.set(textRef.current, { opacity: 0, y: 20, filter: "blur(10px)" });
 
-      // 2. Hand Emergence (Slow & Realistic)
+      // 2. Hand Emergence (Faster)
       tl.to(handRef.current, {
         opacity: 1,
         scale: 1,
         filter: "blur(0px)",
-        duration: 3,
+        duration: 1.5,
         ease: "power2.out"
-      }, 0.5);
+      }, 0.3);
 
       tl.to(textRef.current, {
         opacity: 1,
         y: 0,
         filter: "blur(0px)",
-        duration: 2,
+        duration: 1.2,
         ease: "power2.out"
-      }, 1.5);
+      }, 0.8);
 
-      // 3. Rekha Activation (Energy Flow)
+      // 3. Rekha Activation (Energy Flow - Snappier)
       tl.to(linesRef.current, {
         opacity: 0.8,
         strokeDashoffset: 0,
-        duration: 3,
-        stagger: 0.5,
+        duration: 1.8,
+        stagger: 0.3,
         ease: "power1.inOut"
-      }, 2.5);
+      }, 1.5);
 
-      // 4. Energy Wave / Portal (Soft)
+      // 4. Energy Wave / Portal (Soft but Faster)
       tl.to(energyRef.current, {
         scale: 2.5,
         opacity: 0.15,
-        duration: 4,
+        duration: 2.5,
         ease: "power1.inOut"
-      }, 4);
+      }, 2.5);
 
       // 5. Final Ascension
       tl.to(handRef.current, {
         y: -30,
-        duration: 3,
+        duration: 2,
         ease: "power1.inOut"
-      }, 5);
+      }, 3);
 
     }, containerRef);
 
@@ -102,7 +102,7 @@ const Intro = ({ onComplete }) => {
               opacity: [null, 0]
             }}
             transition={{ 
-              duration: Math.random() * 5 + 5, 
+              duration: Math.random() * 3 + 3, 
               repeat: Infinity,
               ease: "linear"
             }}
@@ -166,7 +166,7 @@ const Intro = ({ onComplete }) => {
               key={`i1-${i}`}
               initial={{ opacity: 0, filter: "blur(12px)", y: 5 }}
               animate={{ opacity: 1, filter: "blur(0px)", y: 0 }}
-              transition={{ duration: 1.5, delay: 1 + i * 0.05, ease: "easeOut" }}
+              transition={{ duration: 0.8, delay: 0.5 + i * 0.03, ease: "easeOut" }}
               className="inline-block whitespace-pre"
             >
               {char}
@@ -180,7 +180,7 @@ const Intro = ({ onComplete }) => {
               key={`i2-${i}`}
               initial={{ opacity: 0, filter: "blur(8px)" }}
               animate={{ opacity: 1, filter: "blur(0px)" }}
-              transition={{ duration: 1.2, delay: 2 + i * 0.02, ease: "easeOut" }}
+              transition={{ duration: 0.6, delay: 1.2 + i * 0.01, ease: "easeOut" }}
               className="text-[8px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.3em] text-[#14B8A6]/60 inline-block whitespace-pre"
             >
               {char}
